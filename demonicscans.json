@@ -1,0 +1,13 @@
+{
+    "id": "demoniscans",
+    "name": "Demonic Scans",
+    "version": "1.0.0",
+    "language": "typescript",
+    "type": "manga-provider",
+    "description": "Integrates Demonic Scans as a manga provider for Seanime.",
+    "author": "Faddix",
+    "icon": "https://raw.githubusercontent.com/faddix/demonicscans/main/src/demonicscans-icon.png",
+    "lang": "en",
+    "payloadURI": "https://raw.githubusercontent.com/faddix/demonicscans/main/demonicscans.js",
+    "manifestURI": "https://raw.githubusercontent.com/faddix/demonicscans/main/demonicscans.json"
+}
