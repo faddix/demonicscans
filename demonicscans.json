@@ -8,6 +8,6 @@
     "author": "Faddix",
     "icon": "https://raw.githubusercontent.com/faddix/demonicscans/main/src/demonicscans-icon.png",
     "lang": "en",
-    "payloadURI": "https://raw.githubusercontent.com/faddix/demonicscans/main/demonicscans.js",
+    "payloadURI": "https://raw.githubusercontent.com/faddix/demonicscans/main/demonicscans.ts",
     "manifestURI": "https://raw.githubusercontent.com/faddix/demonicscans/main/demonicscans.json"
 }
